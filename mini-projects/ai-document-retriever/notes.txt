@@ -1,0 +1,3 @@
+Invoices and delivery challans are generated from Odoo 17 templates.
+The bug tracker signs users in with JWT and checks their role on every request.
+Inventory items can be searched, filtered, added and removed.
